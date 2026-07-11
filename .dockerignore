@@ -1,0 +1,5 @@
+# Build the image
+docker build -t notifications-lib .
+
+# Run examples
+docker run notifications-lib
